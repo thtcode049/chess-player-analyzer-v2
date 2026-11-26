@@ -8,7 +8,6 @@
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python)](https://python.org/)
 [![Stockfish](https://img.shields.io/badge/Stockfish-Web%20Worker-red?style=flat-square)](https://stockfishchess.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL%20%2B%20Auth-3ECF8E?style=flat-square&logo=supabase)](https://supabase.com/)
-[![Pytest](https://img.shields.io/badge/Pytest-95%2F95%20Passing-brightgreen?style=flat-square&logo=pytest)](https://docs.pytest.org/)
 [![Frontend Tests](https://img.shields.io/badge/Node%20Tests-73%2F73%20Passing-brightgreen?style=flat-square)](https://nodejs.org/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)]()
 
@@ -145,11 +144,7 @@ chess-player-analyzer-v2/
 ├── test/                            # Bộ kiểm thử Frontend (Node.js)
 │   ├── moveTree.test.js             # Kiểm thử cây nước đi & biến thể (45/45 tests)
 │   └── middlewareRedirect.test.js   # Kiểm thử bảo vệ route & Guest Mode (28/28 tests)
-├── tests/                           # Bộ kiểm thử Backend Pytest (88/88 tests)
-│   ├── api/test_routes.py           # Kiểm thử tích hợp toàn bộ API routes
-│   └── test_*.py                    # 13 tệp kiểm thử đơn vị thuật toán cờ vua & AI
 ├── vercel.json                      # Cấu hình định tuyến Serverless & Cron trên Vercel
-├── pytest.ini                       # Cấu hình môi trường pytest
 ├── requirements.txt                 # Toàn bộ dependencies Python cho backend
 └── package.json                     # Toàn bộ dependencies Node.js cho frontend
 ```
@@ -174,10 +169,7 @@ source .venv/bin/activate
 # 2. Cài đặt các thư viện cần thiết
 pip install -r requirements.txt
 
-# 3. Chạy bộ kiểm thử backend (95/95 tests)
-pytest
-
-# 4. Khởi chạy máy chủ FastAPI cục bộ tại cổng 8000
+# 3. Khởi chạy máy chủ FastAPI cục bộ tại cổng 8000
 npm run api
 ```
 
@@ -240,7 +232,6 @@ Mở trình duyệt tại: `http://localhost:3000`.
 
 ## 🧪 Kết Quả Đánh Giá & Kiểm Thử Hệ Thống (Verification Suite)
 
-- Chạy `python -m pytest -q` để kiểm tra hồi quy thống kê, snapshot, briefing và nguồn dẫn của AI.
 - Chạy `npm run typecheck` và `npm run build` để kiểm tra giao diện.
 
 ---
